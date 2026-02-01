@@ -1,0 +1,20 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# Environment files
+application.properties
+application.yml
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Database
+*.db
