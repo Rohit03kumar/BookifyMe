@@ -14,7 +14,7 @@ Search millions of titles, keep your shelves in one place, and pick up right whe
 [![Deployed on Render](https://img.shields.io/badge/Deployed%20on-Render-46E3B7?logo=render&logoColor=white)](https://render.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-5B3DF5.svg)](LICENSE)
 
-[**Live demo**](https://YOUR-APP.onrender.com) · [Report a bug](https://github.com/Sharmahoney201/bookifyme/issues) · [Request a feature](https://github.com/Sharmahoney201/bookifyme/issues)
+[**Live demo**](https://bookifyme.onrender.com) · [Report a bug](https://github.com/Sharmahoney201/bookifyme/issues) · [Request a feature](https://github.com/Sharmahoney201/bookifyme/issues)
 
 </div>
 
