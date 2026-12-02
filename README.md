@@ -19,7 +19,7 @@ Search millions of titles, keep your shelves in one place, and pick up right whe
 </div>
 
 <!-- Add a screenshot: save one as docs/screenshot.png, then uncomment the next line -->
-<!-- <p align="center"><img src="docs/screenshot.png" alt="BookifyMe home page" width="900"></p> -->
+<p align="center"><img src="docs/screenshot.png" alt="BookifyMe home page" width="900"></p> 
 
 > [!NOTE]
 > The live demo runs on free hosting. If nobody has visited for a while, the first page load can take about a minute while the server wakes up.
